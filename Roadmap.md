@@ -12,6 +12,7 @@
 * Fix test/example applications
 * Generate API reference with doxygen
 * Use Travis CI
+* Open a public Trello board using roadmapping
 
 ### Core
 
@@ -46,4 +47,5 @@
 * :heavy_check_mark: Tween animation (easings)
 * :heavy_check_mark: FXAA
 * :heavy_check_mark: Image effects (vignette, grayscale, sepia-tone, chromatic aberration...)
+* Reactive scripting and debug with real-time preview
 * Editor support
