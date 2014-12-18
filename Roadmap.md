@@ -22,11 +22,12 @@
 * :heavy_check_mark: Mac OS X suport
 * :heavy_check_mark: Win32 support
 * :heavy_check_mark: XAudio2 support
-* Add DirectInput support
+* :heavy_check_mark: DirectInput support
 * Add HLSL custom shader support
 * Add Visual Studio 2015 support
 * Add Ogg/Vorbis format support
 * Add XInput support
+* Add Gamepad support for DirectInput and Cocoa
 * Replace OpenAL based AudioEngine with CoreAudio (AudioUnit) on Mac
 * Content pipeline
 * Add WinRT (Windows Store App) support
