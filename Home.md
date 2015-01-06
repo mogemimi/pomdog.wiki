@@ -5,3 +5,10 @@ Target platforms are Mac OS X, Windows Desktop, and Windows Store apps.
 It currently works on Mac OS X.
 
 * [Roadmap](https://github.com/mogemimi/pomdog/wiki/Roadmap)
+
+## Supported Platforms
+
+Pomdog can run on the following platforms:
+
+* Mac OS X
+* Windows Desktop (DirectX 11 and OpenGL)
