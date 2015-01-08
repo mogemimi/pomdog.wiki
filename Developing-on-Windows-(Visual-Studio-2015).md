@@ -1,7 +1,7 @@
-## Requirements
+## Build Requirements
 
 * Git
-* Python 2.x
+* Python 2.7+
 * Windows >= 8
 * Visual Studio 2015+
 
