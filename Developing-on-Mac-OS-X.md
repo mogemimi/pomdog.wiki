@@ -1,4 +1,4 @@
-## Build Requirements
+## Build requirements
 
 * Git
 * Python 2.7+
