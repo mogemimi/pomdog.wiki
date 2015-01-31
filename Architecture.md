@@ -1,3 +1,7 @@
+## Concept
+
+The goal of this project is not "write once, run anywhere".
+
 ## Supported backends
 
 ### Mac OS X
