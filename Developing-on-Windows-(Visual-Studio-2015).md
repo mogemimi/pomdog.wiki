@@ -31,6 +31,7 @@ cd third-party
 git pull origin master
 cd ../tools/gyp
 git pull origin master
+python setup.py install
 ```
 
 ## Generating project files
@@ -39,7 +40,7 @@ Generate visual studio project files:
 
 ```bash
 tools/gyp/gyp build/TestApp.gyp --depth=. -f msvs \
-  -G msvs_version=2013 \
+  -G msvs_version=2015 \
   --generator-output=./build.msvs/ \
   -Dcomponent=static_library
 ```
@@ -48,7 +49,7 @@ You can also use gyp instead of `tools/gyp/gyp`:
 
 ```bash
 gyp build/TestApp.gyp --depth=. -f msvs \
-  -G msvs_version=2013 \
+  -G msvs_version=2015 \
   --generator-output=./build.msvs/ \
   -Dcomponent=static_library
 ```
