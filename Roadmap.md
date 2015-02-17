@@ -23,8 +23,8 @@
 * :heavy_check_mark: Win32 support
 * :heavy_check_mark: XAudio2 support
 * :heavy_check_mark: DirectInput support
-* Add HLSL custom shader support
-* Add Visual Studio 2015 support
+* :heavy_check_mark: Add HLSL custom shader support
+* :heavy_check_mark: Add Visual Studio 2015 support
 * Add Ogg/Vorbis format support
 * Add XInput support
 * Add Gamepad support for DirectInput and Cocoa
