@@ -1,6 +1,21 @@
 ## Concept
 
-The goal of this project is not "write once, run anywhere".
+The goal of this project is not "write once, run anywhere"
+but different approaches to multi-platform development of game applications.
+
+
+## Dependencies
+
+### Compile-time and runtime dependencies
+
+* zlib
+* libpng
+* GLEW (Windows + OpenGL, Linux)
+
+### Build tools
+
+* Python
+* GYP
 
 ## Supported backends
 
