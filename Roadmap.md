@@ -7,6 +7,8 @@
 
 ### TODO
 
+* Add `.clang-format`
+* Remove japanese comments and UTF-8 BOM from C++ sources
 * Add new samples and tutorials
 * Add tutorial on the GitHub wiki
 * Fix test/example applications
