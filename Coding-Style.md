@@ -1,7 +1,7 @@
 ## C++ Coding Style
 
 We don't have any specified coding standards.
-Alternatively please see `.clang-format` file for details of basic coding style for this project.
+Alternatively please see ClangFormat file ([this](https://github.com/mogemimi/pomdog/blob/master/.clang-format)) for details of basic coding style for this project.
 
 And the following links will help you write C++:
 
