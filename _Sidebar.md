@@ -2,7 +2,7 @@
 [Architecture](Architecture)  
 [Roadmap](Roadmap)  
 
-## Game Engine Developers Guide
+#### Game Engine Developers Guide
 
 [Coding Style](Coding-Style)  
 [Developing on Mac OS X](Developing-on-Mac-OS-X)  
