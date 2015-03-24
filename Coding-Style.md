@@ -1,0 +1,47 @@
+## C++ Coding Style
+
+We don't have any specified coding standards.
+Alternatively please see `.clang-format` file for details of basic coding style for this project.
+
+And the following links will help you write C++:
+
+* [Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html)
+* [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html)
+* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+
+If you need further infomation please visit:
+
+* [Blender Coding Style](http://wiki.blender.org/index.php/Dev:Doc/Code_Style)
+* [Blink Coding Style Guidelines](http://www.chromium.org/blink/coding-style)
+* [Inkscape Coding Style](https://inkscape.org/en/develop/coding-style/)
+* [Mozilla Coding Style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
+* [WebKit Coding Style Guidelines](https://www.webkit.org/coding/coding-style.html)
+
+## ClangFormat
+
+### Install ClangFormat using Homebrew
+
+```shell
+brew install clang-format
+```
+
+### Run ClangFormat
+
+From the root of your engine directory, run the following at command line:
+
+```shell
+clang-format path/to/filename.cpp
+```
+
+To edit a file, use `-i` option:
+
+```shell
+clang-format -i path/to/filename.cpp
+```
+
+### See also
+
+For more information about clang-format, please see:
+
+* <http://clang.llvm.org/docs/ClangFormat.html>
+* <http://clang.llvm.org/docs/ClangFormatStyleOptions.html>
