@@ -17,7 +17,7 @@ If you need further infomation please visit:
 * [Mozilla Coding Style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
 * [WebKit Coding Style Guidelines](https://www.webkit.org/coding/coding-style.html)
 
-## ClangFormat
+## How to Use ClangFormat
 
 ### Install ClangFormat using Homebrew
 
