@@ -8,8 +8,8 @@
 ### TODO
 
 * [x] Add `.clang-format`
-* [ ] Remove japanese comments and UTF-8 BOM from C++ sources
-* [ ] Format new coding style
+* [x] Remove japanese comments and UTF-8 BOM from C++ sources
+* [ ] Format new coding style (WIP)
 * [ ] Add new samples and tutorials
 * [ ] Add tutorial on the GitHub wiki
 * [ ] Fix test/example applications
