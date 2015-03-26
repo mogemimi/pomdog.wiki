@@ -7,7 +7,7 @@ And the following links will help you write C++:
 
 * [Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html)
 * [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html)
-* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml)
+* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
 
 If you need further infomation please visit:
 
