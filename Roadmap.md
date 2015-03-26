@@ -3,13 +3,18 @@
 * DirectX 11/OpenGL 4 based modern graphics API
 * (WIP)
 
+> **EDIT (May 26, 2015)** :pencil2:  
+> We migrate Pomdog to the new API. Its progress may cause many breaking changes.
+> In particular, it (1) changes C++ coding style; (2) removes unused classes; and (3) replaces current DirectX 11/OpenGL-based API with DirectX 12/Metal (included Vulkan)-based API.
+
 ## Roadmap
 
 ### TODO
 
 * [x] Add `.clang-format`
 * [x] Remove japanese comments and UTF-8 BOM from C++ sources
-* [ ] Format new coding style (WIP)
+* [ ] **Format new coding style (WIP)**
+* [ ] **Migrate to the new API and redesign the game engine (WIP)**
 * [ ] Add new samples and tutorials
 * [ ] Add tutorial on the GitHub wiki
 * [ ] Fix test/example applications
@@ -28,6 +33,8 @@
 * [x] DirectInput support
 * [x] Add HLSL custom shader support
 * [x] Add Visual Studio 2015 support
+* [ ] **Add Windows Universal Apps support (WIP)**
+* [ ] **Add DirectX 12 support (WIP)**
 * [ ] Add Ogg/Vorbis format support
 * [ ] Add XInput support
 * [ ] Add Gamepad support for DirectInput and Cocoa
@@ -38,7 +45,6 @@
 * [ ] Add iOS (>= 8.0) support
 * [ ] Add Android (>= 5.0) support
 * [ ] Add Vulkan API support
-* [ ] Add DirectX 12 support
 * [ ] Add Metal support
 
 ### Experimental Features
