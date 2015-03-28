@@ -1,10 +1,20 @@
+## Prerequisites
+
+### Cloning unit testing framework
+
+From the root of your engine directory, run:
+
+```shell
+git clone git@github.com:srz-zumix/iutest.git third-party/iutest
+```
+
 ## Running the tests
 
 ### Building under Mac OSX and Xcode
 
 To run all unit tests, use:
 
-```bash
+```shell
 gyp build/unittest.gyp --depth=. -f xcode --generator-output=./build.xcodefiles/
 xcodebuild -project build.xcodefiles/build/unittest.xcodeproj
 build/build/Release/unittest
@@ -14,7 +24,7 @@ build/build/Release/unittest
 
 To run all unit tests, use:
 
-```bash
+```shell
 gyp build/unittest.gyp --depth=. -f msvs -G msvs_version=2013 --generator-output=./build.msvs/
 ```
 
