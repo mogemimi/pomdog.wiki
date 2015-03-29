@@ -15,7 +15,7 @@ git clone git@github.com:srz-zumix/iutest.git third-party/iutest
 To run all unit tests, use:
 
 ```shell
-gyp build/unittest.gyp --depth=. -f xcode --generator-output=./build.xcodefiles/
+gyp build/unittest.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 xcodebuild -project build.xcodefiles/build/unittest.xcodeproj
 build/build/Release/unittest
 ```
@@ -25,7 +25,7 @@ build/build/Release/unittest
 To run all unit tests, use:
 
 ```shell
-gyp build/unittest.gyp --depth=. -f msvs -G msvs_version=2013 --generator-output=./build.msvs/
+gyp build/unittest.gyp --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
 ```
 
 (work in progres... :scream:)

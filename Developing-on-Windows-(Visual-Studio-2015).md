@@ -9,7 +9,7 @@
 
 ### Cloning
 
-```bash
+```shell
 git clone https://github.com/mogemimi/pomdog.git
 ```
 
@@ -17,7 +17,7 @@ git clone https://github.com/mogemimi/pomdog.git
 
 Make sure git is installed. From the root of your engine directory, run:
 
-```bash
+```shell
 cd pomdog
 git clone https://github.com/mogemimi/pomdog-third-party.git third-party
 git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
@@ -25,7 +25,7 @@ git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
 
 ### Updating all dependencies
 
-```bash
+```shell
 cd pomdog
 cd third-party
 git pull origin master
@@ -38,19 +38,19 @@ python setup.py install
 
 Generate visual studio project files:
 
-```bash
+```shell
 tools/gyp/gyp build/TestApp.gyp --depth=. -f msvs \
   -G msvs_version=2015 \
-  --generator-output=./build.msvs/ \
+  --generator-output=build.msvs \
   -Dcomponent=static_library
 ```
 
 You can also use gyp instead of `tools/gyp/gyp`:
 
-```bash
+```shell
 gyp build/TestApp.gyp --depth=. -f msvs \
   -G msvs_version=2015 \
-  --generator-output=./build.msvs/ \
+  --generator-output=build.msvs \
   -Dcomponent=static_library
 ```
 

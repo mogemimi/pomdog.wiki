@@ -9,7 +9,7 @@
 
 ### Cloning
 
-```bash
+```shell
 git clone https://github.com/mogemimi/pomdog.git
 ```
 
@@ -17,7 +17,7 @@ git clone https://github.com/mogemimi/pomdog.git
 
 Make sure git is installed. From the root of your engine directory, run:
 
-```bash
+```shell
 cd pomdog
 git clone https://github.com/mogemimi/pomdog-third-party.git third-party
 git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
@@ -25,12 +25,10 @@ git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
 
 ### Updating all dependencies
 
-```bash
+```shell
 cd pomdog
-cd third-party
-git pull origin master
-cd ../tools/gyp
-git pull origin master
+cd third-party && git pull origin master && cd ..
+cd tools/gyp && git pull origin master && cd ../..
 ```
 
 ## How to build
@@ -39,32 +37,32 @@ git pull origin master
 
 **1. Generating the Xcode project file**
 
-```bash
-tools/gyp/gyp build/TestApp.gyp --depth=. -f xcode --generator-output=./build.xcodefiles/
+```shell
+tools/gyp/gyp build/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 ```
 
 You can also use `gyp` instead of `tools/gyp/gyp`:
 
-```bash
-gyp build/TestApp.gyp --depth=. -f xcode --generator-output=./build.xcodefiles/
+```shell
+gyp build/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 ```
 
 For information on how to install gyp, see [How to Install GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP) on the wiki.
 
 **2. Building (Release/Debug)**
 
-```
+```shell
 xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj
 ```
 
 To build in release mode, use `-configuration` option:
 
-```bash
+```shell
 xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj -configuration Release
 ```
 
 **3. Running app**
 
-```bash
+```shell
 open build/build/Release/TestApp.app
 ```
