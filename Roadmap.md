@@ -14,7 +14,8 @@
 * [ ] Add tutorial on the GitHub wiki
 * [ ] Fix test/example applications
 * [ ] Generate API reference with doxygen
-* [ ] Use Travis CI
+* [x] Use Travis CI
+* [ ] Add gitter chat
 * [ ] Open a public Trello board using roadmapping
 
 ### Core
