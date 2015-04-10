@@ -3,7 +3,6 @@
 The goal of this project is not "write once, run anywhere"
 but different approaches to multi-platform development of game applications.
 
-
 ## Dependencies
 
 ### Compile-time and runtime dependencies
@@ -14,8 +13,8 @@ but different approaches to multi-platform development of game applications.
 
 ### Build tools
 
-* Python
-* GYP
+* Python 2
+* GYP (Generate Your Projects)
 
 ## Supported backends
 
@@ -30,7 +29,8 @@ but different approaches to multi-platform development of game applications.
 ### Win32
 
 * Win32 + OpenGL 3.3/4.1
-* Win32 + DirectX 11
+* Win32 + Direct3D 11
+* (WIP) Win32 + Direct3D 12
 * (WIP) Gamepad: DirectInput 8
 * (WIP) Gamepad: XInput
 * Audio: XAudio
@@ -44,4 +44,12 @@ but different approaches to multi-platform development of game applications.
 
 ### Windows Store App/Universal Windows App
 
-* (WIP) WinRT + DirectX 11
+* (WIP) WinRT + Direct3D 11
+* (WIP) WinRT + Direct3D 12
+
+## Supported Third-party Editors (Experimental)
+
+* MagicaVoxel
+* Spine
+* TexturePacker
+* LibGDX Hiero

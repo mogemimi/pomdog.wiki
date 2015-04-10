@@ -1,15 +1,8 @@
-## Features
-
-* DirectX 12/Metal based modern graphics API
-* Work on DirectX 11 and OpenGL 3.3/4.1
-
-Pomdog is a conformant implementation of Modern Graphics API (ex. Metal, DirectX 12 and Vulkan) specification, currently works on DirectX 11 and OpenGL 3.3/4.1.
+## Roadmap
 
 > **EDIT (May 26, 2015)** :pencil2:  
 > We migrate Pomdog to the new API. Its progress may cause many breaking changes.
 > In particular, it (1) changes C++ coding style; (2) removes unused classes; and (3) replaces current DirectX 11/OpenGL 4-based API with DirectX 12/Metal/Vulkan-based API.
-
-## Roadmap
 
 ### TODO
 
