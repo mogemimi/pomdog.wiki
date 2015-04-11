@@ -66,3 +66,36 @@ xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj -configuration Rele
 ```shell
 open build/build/Release/TestApp.app
 ```
+
+## How to deploy your app on Mac
+
+First, build in release mode:
+
+```shell
+xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj -configuration Release
+```
+
+Second, bundle frameworks with application.
+Copy `Pomdog.framework` into your application (.app):
+
+```shell
+cd build/build/Release
+mkdir TestApp.app/Contents/Frameworks
+cp -R Pomdog.framework TestApp.app/Contents/Frameworks
+```
+
+To replace dynamic library path with a new location, use `install_name_tool`:
+
+```shell
+export POMDOG_DYLIB_OLD=@executable_path/../../../Pomdog.framework/Versions/A/Pomdog
+export POMDOG_DYLIB_NEW=@executable_path/../Frameworks/Pomdog.framework/Versions/A/Pomdog
+export POMDOG_EXECUTABLE=TestApp.app/Contents/MacOS/TestApp
+
+install_name_tool -change $POMDOG_DYLIB_OLD $POMDOG_DYLIB_NEW $POMDOG_EXECUTABLE
+```
+
+Finally, run your application:
+
+```shell
+open TestApp.app
+```
