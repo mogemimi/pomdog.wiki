@@ -15,7 +15,7 @@
 * [ ] Fix test/example applications
 * [ ] Generate API reference with doxygen
 * [x] Use Travis CI
-* [ ] Add gitter chat
+* [x] Add [Gitter](https://gitter.im/mogemimi/pomdog) chat
 * [ ] Open a public Trello board using roadmapping
 
 ### Core
