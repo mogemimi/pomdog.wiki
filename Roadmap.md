@@ -10,7 +10,7 @@
 * [x] Remove japanese comments and UTF-8 BOM from C++ sources
 * [x] Format new coding style
 * [ ] **Migrate to the new API and redesign the game engine (WIP)**
-* [ ] **Add Win32 empty project to quickstart**
+* [x] Add Win32 empty project to quickstart
 * [ ] Add new samples and tutorials
 * [ ] Add tutorial on the GitHub wiki
 * [ ] Fix test/example applications
@@ -30,7 +30,7 @@
 * [x] DirectInput support
 * [x] Add HLSL custom shader support
 * [x] Add Visual Studio 2015 support
-* [ ] :fire: **Add DirectX 12 support (WIP)** :fire:
+* [ ] :fire: :fire: **Add DirectX 12 support (WIP)** :fire: :fire:
 * [ ] Add Windows Universal Apps support
 * [ ] Add Ogg/Vorbis format support
 * [ ] Add XInput support
