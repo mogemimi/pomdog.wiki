@@ -17,7 +17,7 @@
 * [ ] Generate API reference with doxygen
 * [x] Use Travis CI
 * [x] Add [Gitter](https://gitter.im/mogemimi/pomdog) chat
-* [ ] Open a public Trello board using roadmapping
+* [x] Open a public [Trello](https://trello.com/b/lqd3nwrK/pomdog-game-engine) board using roadmapping
 
 ### Core
 
