@@ -45,3 +45,12 @@ For more information about clang-format, please see:
 
 * <http://clang.llvm.org/docs/ClangFormat.html>
 * <http://clang.llvm.org/docs/ClangFormatStyleOptions.html>
+
+## How to Use Code Refactoring Tool
+
+```shell
+cd pomdog
+python tools/refactor_sources.py experimental/
+python tools/refactor_sources.py include/
+python tools/refactor_sources.py src/
+```
