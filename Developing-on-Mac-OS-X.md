@@ -38,13 +38,13 @@ cd tools/gyp && git pull origin master && cd ../..
 **1. Generating the Xcode project file**
 
 ```shell
-tools/gyp/gyp build/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
+python tools/gyp/gyp_main.py test/TestApp/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 ```
 
 You can also use `gyp` instead of `tools/gyp/gyp`:
 
 ```shell
-gyp build/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
+gyp test/TestApp/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 ```
 
 For information on how to install gyp, see [How to Install GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP) on the wiki.
@@ -52,19 +52,19 @@ For information on how to install gyp, see [How to Install GYP](https://github.c
 **2. Building (Release/Debug)**
 
 ```shell
-xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj
+xcodebuild -project build.xcodefiles/test/TestApp/TestApp.xcodeproj
 ```
 
 To build in release mode, use `-configuration` option:
 
 ```shell
-xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj -configuration Release
+xcodebuild -project build.xcodefiles/test/TestApp/TestApp.xcodeproj -configuration Release
 ```
 
 **3. Running app**
 
 ```shell
-open build/build/Release/TestApp.app
+open test/TestApp/build/Release/TestApp.app
 ```
 
 ## How to deploy your app on Mac
@@ -72,14 +72,14 @@ open build/build/Release/TestApp.app
 First, build in release mode:
 
 ```shell
-xcodebuild -project build.xcodefiles/build/TestApp.xcodeproj -configuration Release
+xcodebuild -project build.xcodefiles/test/TestApp/TestApp.xcodeproj -configuration Release
 ```
 
 Second, bundle frameworks with application.
 Copy `Pomdog.framework` into your application (.app):
 
 ```shell
-cd build/build/Release
+cd test/TestApp/build/Release
 mkdir TestApp.app/Contents/Frameworks
 cp -R Pomdog.framework TestApp.app/Contents/Frameworks
 ```
