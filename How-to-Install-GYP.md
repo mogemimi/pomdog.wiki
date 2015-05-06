@@ -3,30 +3,38 @@ Pomdog need a [Generate Your Projects (GYP)](https://code.google.com/p/gyp/) to 
 ## Requirements
 
 * Git
-* Python 2.7+
+* Python 2.7+ (GYP does not support Python 3, at the moment)
+
+## (Prerequisites) Installing setuptools
+
+```shell
+wget https://bootstrap.pypa.io/ez_setup.py -O - | python - --user
+```
+
+For details, please see https://pypi.python.org/pypi/setuptools#unix-wget.
 
 ## Installing GYP
 
 First, install GYP from https://chromium.googlesource.com/external/.  
 From the root of your engine directory, run:
 
-```bash
+```shell
 cd pomdog
 git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
 ```
 
-Second, run ```setup.py```.
+Second, run `setup.py`.
 
 To install globally with gyp (Linux/Mac):
 
-```bash
+```shell
 cd tools/gyp
 [sudo] python setup.py install
 ```
 
 On Windows systems you can do:
 
-```bash
+```shell
 cd tools/gyp
 python setup.py install
 ```
@@ -35,6 +43,6 @@ Finally, check if `gyp` is installed.
 
 Linux and Mac:
 
-```bash
+```shell
 which gyp
 ```
