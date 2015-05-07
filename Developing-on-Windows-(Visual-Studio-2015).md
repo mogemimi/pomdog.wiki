@@ -20,16 +20,20 @@ Make sure git is installed. From the root of your engine directory, run:
 ```shell
 cd pomdog
 git clone https://github.com/mogemimi/pomdog-third-party.git third-party
-git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
+git clone --depth=1 https://chromium.googlesource.com/external/gyp.git tools/gyp
 ```
 
 ### Updating all dependencies
 
+Third-party libraries:
 ```shell
-cd pomdog
 cd third-party
 git pull origin master
-cd ../tools/gyp
+```
+
+GYP:
+```shell
+cd tools/gyp
 git pull origin master
 python setup.py install
 ```
@@ -38,17 +42,27 @@ python setup.py install
 
 Generate visual studio project files:
 
+**PowerShell and Windows command prompt (Cmd)**
+
+```powershell
+python tools\gyp\gyp_main.py test\TestApp\TestApp.gyp `
+  --depth=. -f msvs -G msvs_version=2015 `
+  --generator-output=build.msvs `
+  -Dcomponent=static_library
+```
+
+**Git Bath**
 ```shell
-tools/gyp/gyp build/TestApp.gyp --depth=. -f msvs \
-  -G msvs_version=2015 \
+python tools/gyp/gyp_main.py test/TestApp/TestApp.gyp \
+  --depth=. -f msvs -G msvs_version=2015 \
   --generator-output=build.msvs \
   -Dcomponent=static_library
 ```
 
-You can also use gyp instead of `tools/gyp/gyp`:
+You can also use `gyp` instead of `python tools/gyp/gyp_main.py`:
 
 ```shell
-gyp build/TestApp.gyp --depth=. -f msvs \
+gyp test/TestApp/TestApp.gyp --depth=. -f msvs \
   -G msvs_version=2015 \
   --generator-output=build.msvs \
   -Dcomponent=static_library
@@ -58,6 +72,26 @@ For information on how to install gyp, see [How to Install GYP](https://github.c
 
 ## Building under MSBuild (Visual Studio 2015)
 
-Open the Visual Studio solution file after generating using GYP.
+**PowerShell**
+
+```powershell
+$env:Path += ";C:\Program Files (x86)\MSBuild\14.0\Bin"
+MSBuild build.msvs\test\TestApp\TestApp.sln /t:Build /p:Configuration=Release
+```
+
+**Windows command prompt**
+
+```cmd
+set PATH=C:\Program Files (x86)\MSBuild\14.0\Bin;%PATH%
+MSBuild build.msvs\test\TestApp\TestApp.sln /t:Build /p:Configuration=Release
+```
+
+**Git Bash (MinGW)**
+
+```shell
+export PATH="$PATH:/c/Program Files (x86)/MSBuild/14.0/Bin"
+MSBuild.exe build.msvs/test/TestApp/TestApp.sln -t:Build -p:Configuration=Release
+```
+
 
 WIP :scream:
