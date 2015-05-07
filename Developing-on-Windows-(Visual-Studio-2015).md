@@ -42,12 +42,21 @@ python setup.py install
 
 Generate visual studio project files:
 
-**PowerShell and Windows command prompt (Cmd)**
+**PowerShell**
 
 ```powershell
 python tools\gyp\gyp_main.py test\TestApp\TestApp.gyp `
   --depth=. -f msvs -G msvs_version=2015 `
   --generator-output=build.msvs `
+  -Dcomponent=static_library
+```
+
+**Windows command prompt (Cmd)**
+
+```cmd
+python tools\gyp\gyp_main.py test\TestApp\TestApp.gyp ^
+  --depth=. -f msvs -G msvs_version=2015 ^
+  --generator-output=build.msvs ^
   -Dcomponent=static_library
 ```
 
