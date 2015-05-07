@@ -41,7 +41,7 @@ cd tools/gyp && git pull origin master && cd ../..
 python tools/gyp/gyp_main.py test/TestApp/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
 ```
 
-You can also use `gyp` instead of `tools/gyp/gyp`:
+You can also use `gyp` instead of `python tools/gyp/gyp_main.py`:
 
 ```shell
 gyp test/TestApp/TestApp.gyp --depth=. -f xcode --generator-output=build.xcodefiles
