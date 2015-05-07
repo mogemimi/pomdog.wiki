@@ -5,7 +5,7 @@
 From the root of your engine directory, run:
 
 ```shell
-git clone git@github.com:srz-zumix/iutest.git third-party/iutest
+git clone --depth=1 git@github.com:srz-zumix/iutest.git third-party/iutest
 ```
 
 ## Running the tests
