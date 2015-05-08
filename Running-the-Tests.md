@@ -24,8 +24,18 @@ build/build/Release/unittest
 
 To run all unit tests, use:
 
+**PowerShell**
+
+```powershell
+python tools\gyp\gyp_main.py build\unittest.gyp `
+  --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
+```
+
+**Git Bash (MinGW)**
+
 ```shell
-gyp build/unittest.gyp --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
+python tools/gyp/gyp_main.py build/unittest.gyp \
+  --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
 ```
 
 (work in progres... :scream:)
