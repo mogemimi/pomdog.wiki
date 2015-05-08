@@ -102,5 +102,10 @@ export PATH="$PATH:/c/Program Files (x86)/MSBuild/14.0/Bin"
 MSBuild.exe build.msvs/test/TestApp/TestApp.sln -t:Build -p:Configuration=Release
 ```
 
-
 WIP :scream:
+
+## NOTE
+
+|Working Directory|
+|:----------------|
+|$(ProjectDir)..\..\..\test\TestApp|
