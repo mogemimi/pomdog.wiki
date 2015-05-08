@@ -108,4 +108,4 @@ WIP :scream:
 
 |Working Directory|
 |:----------------|
-|$(ProjectDir)..\..\..\test\TestApp|
+|`$(ProjectDir)..\..\..\test\TestApp`|
