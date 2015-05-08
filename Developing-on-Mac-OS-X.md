@@ -20,7 +20,7 @@ Make sure git is installed. From the root of your engine directory, run:
 ```shell
 cd pomdog
 git clone https://github.com/mogemimi/pomdog-third-party.git third-party
-git clone https://chromium.googlesource.com/external/gyp.git tools/gyp
+git clone --depth=1 https://chromium.googlesource.com/external/gyp.git tools/gyp
 ```
 
 ### Updating all dependencies
