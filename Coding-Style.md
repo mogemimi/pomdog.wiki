@@ -1,15 +1,18 @@
 ## C++ Coding Style
 
-We don't have any specified coding standards.
-Alternatively please see [ClangFormat file](https://github.com/mogemimi/pomdog/blob/master/.clang-format) for details about basic coding style of this project.
+We don't have any explicit C++ coding standards.
+Alternatively Pomdog use [ClangFormat](#how-to-use-clangformat) so please see [ClangFormat file](https://github.com/mogemimi/pomdog/blob/master/.clang-format) for details about basic coding style of this project.
+
+In general you should follow the widely used coding standards, such as the followings:
+
+* [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html)
+* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
 
 And the following links will help you write C++:
 
 * [Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html)
-* [LLVM Coding Standards](http://llvm.org/docs/CodingStandards.html)
-* [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html)
 
-If you need further infomation please visit:
+If you need further information, please visit:
 
 * [Blender Coding Style](http://wiki.blender.org/index.php/Dev:Doc/Code_Style)
 * [Blink Coding Style Guidelines](http://www.chromium.org/blink/coding-style)
