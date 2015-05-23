@@ -66,5 +66,5 @@ build.msvs\test\FrameworkTest\Release\unittest
 
 **Git Bash (MinGW)**
 ```shell
-build.msvs/test/FrameworkTest/Debug/unittest.exe
+build.msvs/test/FrameworkTest/Release/unittest.exe
 ```
