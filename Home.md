@@ -25,3 +25,7 @@ Pomdog can run on the following platforms:
 
 * Mac OS X
 * Windows Desktop (DirectX 11 and OpenGL)
+
+>**Note: Support Windows 8 Desktop and Windows Store**  
+>Pomdog will support development of Windows 8 Desktop and Windows Store apps;
+>however, Visual C++ Compiler (2015 RC) doesn't completely support C++14.
