@@ -1,6 +1,6 @@
 ## Pomdog
 
-Pomdog is an open source game engine, written in modern C++, developed as a hobby.
+**Pomdog** is an open source game engine, written in modern C++, developed as a hobby. The engine is publicly available and distributed under the [MIT License](http://opensource.org/licenses/MIT). Check out [LICENSE.md](https://github.com/mogemimi/pomdog/blob/master/LICENSE.md) for more details.
 Target platforms are Mac OS X, Windows Desktop, and Windows Store apps.
 It currently works on Mac OS X and Windows.
 
