@@ -3,7 +3,7 @@
 The goal of this project is not "write once, run anywhere"
 but different approaches to multi-platform development of game applications.
 
-## Supported Platforms
+## Supported platforms
 
 Pomdog is available on the following platforms:
 
@@ -46,7 +46,7 @@ Pomdog is available on the following platforms:
 
 ## Supported backends
 
-### Mac OS X
+#### Mac OS X
 
 * Cocoa + OpenGL 3.3/4.1
 * (WIP) X11 (XQuartz) + OpenGL 2.1
@@ -54,7 +54,7 @@ Pomdog is available on the following platforms:
 * Audio: OpenAL
 * (WIP) Audio: CoreAudio/AudioUnit Toolkit
 
-### Win32
+#### Win32
 
 * Win32 + OpenGL 3.3/4.1
 * Win32 + Direct3D 11
@@ -63,19 +63,19 @@ Pomdog is available on the following platforms:
 * (WIP) Gamepad: XInput
 * Audio: XAudio
 
-### Ubuntu (Linux)
+#### Ubuntu (Linux)
 
 * (WIP) X11 + OpenGL 2.1
 * (WIP) Gamepad: Linux kernel
 * (WIP) Audio: OpenAL
 * (WIP) Qt + Ubuntu SDK
 
-### Windows Store App/Universal Windows App
+#### Windows Store App/Universal Windows App
 
 * (WIP) WinRT + Direct3D 11
 * (WIP) WinRT + Direct3D 12
 
-## Supported Third-party Editors (Experimental)
+## Supported third-party editors (experimental features)
 
 * MagicaVoxel
 * Spine
