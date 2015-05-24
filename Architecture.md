@@ -13,7 +13,7 @@ but different approaches to multi-platform development of game applications.
 
 ### Build tools
 
-* Python 2
+* Python 2.7 (Python 3 is not supported yet, for running the [GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP))
 * GYP (Generate Your Projects)
 
 ## Supported backends
