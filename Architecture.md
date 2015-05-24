@@ -3,18 +3,46 @@
 The goal of this project is not "write once, run anywhere"
 but different approaches to multi-platform development of game applications.
 
+## Supported Platforms
+
+Pomdog is available on the following platforms:
+
+* Mac OS X
+* Windows Desktop (OpenGL, DirectX 11 and DirectX 12)
+
+>**Note: Support Windows 8 Desktop and Windows Store**  
+>Pomdog will support development of Windows 8 Desktop and Windows Store apps;
+>however, Visual C++ Compiler (2015 RC) doesn't completely support C++14.
+
+#### Runtime requirements
+
+* Mac OS X 10.9 and higher
+* Windows 8 and higher
+* Direct3D 11 and 11.1
+* Direct3D 12 (preliminary)
+* OpenGL 4
+
+#### Build requirements
+
+* Xcode 6.3+ (Apple LLVM 6.1 based on Clang 3.6)
+* Visual Studio 2015+
+* Python 2.7 (Python 3 is not supported yet, for running the [GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP))
+
 ## Dependencies
 
-### Compile-time and runtime dependencies
+#### Build tools
+
+* GYP (Generate Your Projects)
+
+#### Compile-time and runtime dependencies
 
 * zlib
 * libpng
-* GLEW (Windows + OpenGL, Linux)
+* GLEW (for Linux, X11 and Windows Desktop + OpenGL)
 
-### Build tools
+#### Dependencies to compile and run the unit tests
 
-* Python 2.7 (Python 3 is not supported yet, for running the [GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP))
-* GYP (Generate Your Projects)
+* iutest
 
 ## Supported backends
 
