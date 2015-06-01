@@ -20,6 +20,7 @@ If you need further information, please visit:
 * [Blink Coding Style Guidelines](http://www.chromium.org/blink/coding-style)
 * [Inkscape Coding Style](https://inkscape.org/en/develop/coding-style/)
 * [Mozilla Coding Style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
+* [Qt - API Design Principles](https://wiki.qt.io/API_Design_Principles)
 * [WebKit Coding Style Guidelines](https://www.webkit.org/coding/coding-style.html)
 
 ## How to Use ClangFormat
