@@ -3,6 +3,10 @@
 The goal of this project is not "write once, run anywhere"
 but different approaches to multi-platform development of game applications.
 
+## Overview
+
+![Architecture Overview](images/RenderSystem-Architecture-Overview.png)
+
 ## Supported platforms
 
 Pomdog is available on the following platforms:
@@ -39,6 +43,12 @@ Pomdog is available on the following platforms:
 * zlib
 * libpng
 * GLEW (for Linux, X11 and Windows Desktop + OpenGL)
+
+#### External runtime dependencies
+
+* RapidJSON
+* stb
+* UTF8-CPP
 
 #### Dependencies to compile and run the unit tests
 
