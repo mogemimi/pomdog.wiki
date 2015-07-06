@@ -24,7 +24,7 @@ You are welcome to use it and participate in the development by adding issues, s
 * [Developing on Mac OS X](Developing-on-Mac-OS-X)
 * [Developing on Windows (Visual Studio 2015)](Developing-on-Windows-(Visual-Studio-2015))
 * [Running the Tests](Running-the-Tests)
-* [Setting Up Development Environment on Ubuntu](Setting-Up-Development-Environment-on-Ubuntu.md)
+* [Setting Up Development Environment on Ubuntu](Setting-Up-Development-Environment-on-Ubuntu)
 
 ## Features
 
