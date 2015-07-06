@@ -9,12 +9,21 @@ It currently works on Mac OS X and Windows.
 * [Trello board](https://trello.com/b/lqd3nwrK/pomdog-game-engine)
 * [Gitter chat room](https://gitter.im/mogemimi/pomdog)
 
+## How to build
+
+* [Building Runtime Libraries on Linux](Building-Runtime-Libraries-on-Linux)
+* [Building Runtime Libraries on Mac OS X](Building-Runtime-Libraries-on-Mac-OS-X)
+
+## Contributing
+
 You are welcome to use it and participate in the development by adding issues, submitting pull requests or forking the code on Github. For more information about how to develop, see the following pages:
 
 * [Coding Style](https://github.com/mogemimi/pomdog/wiki/Coding-Style)
+* [Download Build Dependencies](https://github.com/mogemimi/pomdog/wiki/Download-Build-Dependencies)
 * [Developing on Mac OS X](https://github.com/mogemimi/pomdog/wiki/Developing-on-Mac-OS-X)
 * [Developing on Windows (Visual Studio 2015)](https://github.com/mogemimi/pomdog/wiki/Developing-on-Windows-(Visual-Studio-2015))
 * [Running the Tests](https://github.com/mogemimi/pomdog/wiki/Running-the-Tests)
+* [Setting Up Development Environment on Ubuntu](Setting-Up-Development-Environment-on-Ubuntu.md)
 
 ## Features
 
