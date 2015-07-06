@@ -7,7 +7,7 @@
 
 For more details about installation of build requirements, please see [Setting Up Development Environment on Ubuntu](Setting-Up-Development-Environment-on-Ubuntu).
 
-## How to build
+## Get the sources
 
 First, acquire the source code and all dependencies by cloning the git repository.
 
@@ -19,7 +19,7 @@ python tools/download_dependencies.py
 
 Please see [Download Build Dependencies](https://github.com/mogemimi/pomdog/wiki/Download-Build-Dependencies) for more information.
 
-#### Generating Makefiles
+## Generating Makefiles
 
 Second, you need to generate Makefiles using GYP wrapper script:
 
@@ -27,7 +27,7 @@ Second, you need to generate Makefiles using GYP wrapper script:
 python tools/gyp.py build/pomdog.gyp -f make
 ```
 
-#### Compiling source code
+## Compiling source code
 
 ```sh
 export CC=clang

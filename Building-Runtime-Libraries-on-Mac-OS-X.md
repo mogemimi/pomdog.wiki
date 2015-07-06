@@ -3,7 +3,7 @@
 * Mac OS X 10.9 and Xcode 6.3
 * Python 2.7+
 
-## How to build
+## Get the sources
 
 First, acquire the source code and all dependencies by cloning the git repository.
 

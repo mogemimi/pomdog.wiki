@@ -13,6 +13,7 @@ It currently works on Mac OS X and Windows.
 
 * [Building Runtime Libraries on Linux](Building-Runtime-Libraries-on-Linux)
 * [Building Runtime Libraries on Mac OS X](Building-Runtime-Libraries-on-Mac-OS-X)
+* [Building Runtime Libraries on Windows](Building-Runtime-Libraries-on-Windows)
 
 ## Contributing
 
