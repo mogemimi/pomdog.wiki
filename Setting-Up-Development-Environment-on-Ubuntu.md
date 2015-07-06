@@ -2,19 +2,21 @@
 
 * Ubuntu 15.04 and later
 
-## Installing Git
+## Setup environment
+
+#### Installing Git
 
 ```sh
 sudo apt-get install git
 ```
 
-## Installing Clang and "libc++"
+#### Installing Clang and "libc++"
 
 ```sh
 sudo apt-get install clang libc++-dev
 ```
 
-## Installing OpenGL and OpenAL utilities
+#### Installing OpenGL and OpenAL utilities
 
 ```sh
 # Installing OpenGL utilities
