@@ -23,7 +23,7 @@ Please see [Download Build Dependencies](https://github.com/mogemimi/pomdog/wiki
 
 ```sh
 # Generate Makefiles
-python tools/generate_projects.py
+python tools/gyp.py test/FrameworkTest/unittest.gyp -f make
 
 # Compiling source code
 export CC=clang
@@ -43,7 +43,7 @@ To run all unit tests, use:
 
 ```sh
 # Generating Xcode project files
-python tools/gyp_main.py test/FrameworkTest/unittest.gyp --depth=. -f xcode --generator-output=build.xcodefiles
+python tools/gyp.py test/FrameworkTest/unittest.gyp -f xcode
 
 # Compiling source code
 xcodebuild -project build.xcodefiles/test/FrameworkTest/unittest.xcodeproj
