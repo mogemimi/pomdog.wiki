@@ -1,25 +1,54 @@
 ## Prerequisites
 
+#### Build requirements
+
 * Git
-* Python
-* Xcode (Mac)
+* Python 2.7
+* Xcode 6.3 (Mac)
 * Visual Studio 2015 (Windows)
+* Clang 3.6 (Linux)
 
-### Cloning unit testing framework
+#### Cloning unit testing framework
 
-From the root of your engine directory, run:
+First, you need to download build dependencies and unit testing framework.
 
-```shell
-git clone --depth=1 git@github.com:srz-zumix/iutest.git third-party/iutest
+```sh
+cd path/to/pomdog
+python tools/download_dependencies.py
+```
+
+Please see [Download Build Dependencies](https://github.com/mogemimi/pomdog/wiki/Download-Build-Dependencies) for more details.
+
+## Build and run the unit tests on Linux
+
+```sh
+# Generate Makefiles
+python tools/generate_projects.py
+
+# Compiling source code
+export CC=clang
+export CXX=clang++
+export LINK=clang++
+export CXXFLAGS="-std=c++14 -stdlib=libc++"
+export LDFLAGS="-stdlib=libc++"
+make -C build.makefiles
+
+# Run the unit tests
+build.makefiles/out/Release/unittest
 ```
 
 ## Build and run the unit tests on Mac OS X
 
 To run all unit tests, use:
 
-```shell
-gyp test/FrameworkTest/unittest.gyp --depth=. -f xcode --generator-output=build.xcodefiles
+```sh
+# Generating Xcode project files
+python tools/gyp_main.py test/FrameworkTest/unittest.gyp --depth=. -f xcode --generator-output=build.xcodefiles
+
+# Compiling source code
 xcodebuild -project build.xcodefiles/test/FrameworkTest/unittest.xcodeproj
+
+# Run the unit tests
 test/FrameworkTest/build/Release/unittest
 ```
 
@@ -34,7 +63,7 @@ python tools\gyp\gyp_main.py test/FrameworkTest/unittest.gyp `
 ```
 
 **Git Bash (MinGW)**
-```shell
+```sh
 python tools/gyp/gyp_main.py test/FrameworkTest/unittest.gyp \
   --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
 ```
@@ -50,7 +79,7 @@ $options = '/t:Build', '/p:Configuration=Release'
 ```
 
 **Git Bash (MinGW)**
-```shell
+```sh
 export MSBUILD="/c/Program Files (x86)/MSBuild/14.0/Bin/MSBuild.exe"
 "$MSBUILD" build.msvs/test/FrameworkTest/unittest.sln -t:Build -p:Configuration=Release
 ```
@@ -65,6 +94,6 @@ build.msvs\test\FrameworkTest\Release\unittest
 ```
 
 **Git Bash (MinGW)**
-```shell
+```sh
 build.msvs/test/FrameworkTest/Release/unittest.exe
 ```
