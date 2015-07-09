@@ -4,6 +4,10 @@
 [Architecture](Architecture)  
 [Roadmap](Roadmap)  
 
+#### Getting Started
+
+[Getting Started](Getting-Started)  
+
 #### How to build
 
 [Building Runtime Libraries on Linux](Building-Runtime-Libraries-on-Linux)  

@@ -9,6 +9,10 @@ It currently works on Mac OS X and Windows.
 * [Trello board](https://trello.com/b/lqd3nwrK/pomdog-game-engine)
 * [Gitter chat room](https://gitter.im/mogemimi/pomdog)
 
+## Getting Started
+
+* [Getting Started](Getting-Started)
+
 ## How to build
 
 * [Building Runtime Libraries on Linux](Building-Runtime-Libraries-on-Linux)
