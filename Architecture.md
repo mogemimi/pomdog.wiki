@@ -3,20 +3,15 @@
 The goal of this project is not "write once, run anywhere"
 but different approaches to multi-platform development of game applications.
 
-## Overview
-
-![Architecture Overview](images/RenderSystem-Architecture-Overview.png)
+![Architecture Overview](images/Pomdog-Architecture.png)
 
 ## Supported platforms
 
 Pomdog is available on the following platforms:
 
+* Linux
 * Mac OS X
 * Windows Desktop (OpenGL, DirectX 11 and DirectX 12)
-
->**Note: Support Windows 8 Desktop and Windows Store**  
->Pomdog will support development of Windows 8 Desktop and Windows Store apps;
->however, Visual C++ Compiler (2015 RC) doesn't completely support C++14.
 
 #### Runtime requirements
 
@@ -59,12 +54,11 @@ Pomdog is available on the following platforms:
 #### Mac OS X
 
 * Cocoa + OpenGL 3.3/4.1
-* (WIP) X11 (XQuartz) + OpenGL 2.1
-* (WIP) Gamepad: IOKit (IOHIDManager)
 * Audio: OpenAL
+* (WIP) Gamepad: IOKit (IOHIDManager)
 * (WIP) Audio: CoreAudio/AudioUnit Toolkit
 
-#### Win32
+#### Windows Desktop (Win32)
 
 * Win32 + OpenGL 3.3/4.1
 * Win32 + Direct3D 11
@@ -73,15 +67,16 @@ Pomdog is available on the following platforms:
 * (WIP) Gamepad: XInput
 * Audio: XAudio
 
-#### Ubuntu (Linux)
+#### Linux
 
-* (WIP) X11 + OpenGL 2.1
+* X11 + OpenGL 3.3/4.1
+* Audio: OpenAL
 * (WIP) Gamepad: Linux kernel
-* (WIP) Audio: OpenAL
 * (WIP) Qt + Ubuntu SDK
 
 #### Windows Store App/Universal Windows App
 
+* (WIP) Universal Windows Apps
 * (WIP) WinRT + Direct3D 11
 * (WIP) WinRT + Direct3D 12
 
