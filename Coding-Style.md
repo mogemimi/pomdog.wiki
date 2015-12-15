@@ -12,6 +12,7 @@ In general you should follow the widely used coding standards, such as the follo
 
 And the following links will help you write C++:
 
+* [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines)
 * [Bjarne Stroustrup's C++ Style and Technique FAQ](http://www.stroustrup.com/bs_faq2.html)
 
 If you need further information, please visit:
