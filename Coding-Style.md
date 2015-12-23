@@ -3,7 +3,7 @@
 We don't have any explicit C++ coding standards.
 Alternatively Pomdog use [ClangFormat](#how-to-use-clangformat) so please see [ClangFormat file](https://github.com/mogemimi/pomdog/blob/master/.clang-format) for details about basic coding style of this project.
 
-If you would like to contribute and submit pull request, you don't need to worry about some trivial style (e.g. asterisk `*` and ampersand `&` position with `const` in function declaration). We just want things to work automatically (such as Clang Format), so feedback and contributors are very welcome!
+If you would like to contribute and submit pull request, you don't need to worry about some trivial style (e.g. asterisk `*` and ampersand `&` position with `const` in function declaration). We just want things to work automatically (such as ClangFormat), so feedback and contributions are very welcome!
 
 In general you should follow the widely used coding standards, such as the followings:
 
