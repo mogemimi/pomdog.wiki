@@ -1,3 +1,5 @@
+>:warning: **TODO: This is the documentation for older version. These sections needs updating for the latest version of the engine.**
+
 ## Build requirements
 
 * Windows 8 and Visual Studio 2015
