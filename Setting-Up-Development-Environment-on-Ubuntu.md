@@ -1,6 +1,6 @@
 ## Requirements
 
-* Ubuntu 15.04 and later
+* Ubuntu 15.10 and later
 
 ## Setup environment
 
@@ -32,3 +32,10 @@ sudo apt-get install libopenal1 libopenal-dev
 sudo apt-get install mesa-utils
 glxinfo | grep "OpenGL version"
 ```
+
+## Docker image and Dockerfile
+
+Please see:
+
+* <https://github.com/mogemimi/ubuntu-gamedev-docker>
+* <https://hub.docker.com/r/mogemimi/ubuntu-gamedev-wercker/>
