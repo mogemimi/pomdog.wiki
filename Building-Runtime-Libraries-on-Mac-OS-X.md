@@ -1,8 +1,6 @@
->:warning: **TODO: This is the documentation for older version. These sections needs updating for the latest version of the engine.**
-
 ## Build requirements
 
-* Mac OS X 10.9 and Xcode 6.3
+* Mac OS X 10.11 and Xcode 7.2
 * Python 2.7+
 
 ## Get the sources
@@ -12,7 +10,7 @@ First, acquire the source code and all dependencies by cloning the git repositor
 ```sh
 git clone https://github.com/mogemimi/pomdog.git
 cd pomdog
-python tools/download_dependencies.py
+git submodule update --init
 ```
 
 Please see [Download Build Dependencies](https://github.com/mogemimi/pomdog/wiki/Download-Build-Dependencies) for more information.
