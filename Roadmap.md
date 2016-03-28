@@ -1,15 +1,13 @@
 ## Roadmap
 
-> **EDIT (May 26, 2015)** :pencil2:  
-> We migrate Pomdog to the new API. Its progress may cause many breaking changes.
-> In particular, it (1) changes C++ coding style; (2) removes unused classes; and (3) replaces current DirectX 11/OpenGL 4-based API with DirectX 12/Metal/Vulkan-based API.
+:warning: For the latest roadmap details, please see [Trello board](https://trello.com/b/lqd3nwrK/pomdog-game-engine).
 
 ### TODO
 
 * [x] Add `.clang-format`
 * [x] Remove japanese comments and UTF-8 BOM from C++ sources
 * [x] Format new coding style
-* [ ] **Migrate to the new API and redesign the game engine (WIP)**
+* [x] Migrate to the new API and redesign the game engine
 * [x] Add Win32 empty project to quickstart
 * [ ] Add new samples and tutorials
 * [ ] Add tutorial on the GitHub wiki
@@ -30,6 +28,8 @@
 * [x] DirectInput support
 * [x] Add HLSL custom shader support
 * [x] Add Visual Studio 2015 support
+* [x] Add Vulkan API support (:fire: partial)
+* [x] Add Metal support (:fire: partial)
 * [ ] :fire: :fire: **Add DirectX 12 support (WIP)** :fire: :fire:
 * [ ] Add Windows Universal Apps support
 * [ ] Add Ogg/Vorbis format support
@@ -41,8 +41,6 @@
 * [ ] Add Windows Phone (>= 8.0) support
 * [ ] Add iOS (>= 8.0) support
 * [ ] Add Android (>= 5.0) support
-* [ ] Add Vulkan API support
-* [ ] Add Metal support
 
 ### Experimental Features
 
