@@ -4,8 +4,8 @@
 
 * Git
 * Python 2.7+
-* Mac OS X 10.9+
-* Xcode 6.0+ (Apple LLVM 6.0/Clang 3.5)
+* Mac OS X 10.11+
+* Xcode 7.3+ (Apple LLVM version 7.3)
 
 ## Prerequisites
 

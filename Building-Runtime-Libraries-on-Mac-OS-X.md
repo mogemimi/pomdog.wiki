@@ -1,6 +1,6 @@
 ## Build requirements
 
-* Mac OS X 10.11 and Xcode 7.2
+* Mac OS X 10.11 and Xcode 7.3
 * Python 2.7+
 
 ## Get the sources

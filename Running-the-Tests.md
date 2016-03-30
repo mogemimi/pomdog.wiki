@@ -4,9 +4,9 @@
 
 * Git
 * Python 2.7
-* Xcode 6.3 (Mac)
+* Xcode 7.3+ (Mac OS X)
 * Visual Studio 2015 (Windows)
-* Clang 3.6 (Linux)
+* Clang 3.8 (Linux)
 
 #### Cloning unit testing framework
 
