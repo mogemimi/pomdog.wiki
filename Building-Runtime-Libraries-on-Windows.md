@@ -1,6 +1,6 @@
 ## Build requirements
 
-* Windows 8
+* Windows 10
 * Python 2.7+
 * Visual Studio 2017
 * [MSBuild 15.0](https://www.visualstudio.com/downloads/)

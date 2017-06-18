@@ -16,7 +16,7 @@ Pomdog is available on the following platforms:
 #### Runtime requirements
 
 * Mac OS X 10.11 and higher
-* Windows 8 and higher
+* Windows 10 and higher
 * Direct3D 11 and 11.1
 * Direct3D 12 (preliminary)
 * OpenGL 4

@@ -26,7 +26,7 @@ You are welcome to use it and participate in the development by adding issues, s
 * [Coding Style](Coding-Style)
 * [Download Build Dependencies](Download-Build-Dependencies)
 * [Developing on Mac OS X](Developing-on-Mac-OS-X)
-* [Developing on Windows (Visual Studio 2015)](Developing-on-Windows-(Visual-Studio-2015))
+* [Developing on Windows (Visual Studio 2017)](Developing-on-Windows-(Visual-Studio-2017))
 * [Running the Tests](Running-the-Tests)
 * [Setting Up Development Environment on Ubuntu](Setting-Up-Development-Environment-on-Ubuntu)
 

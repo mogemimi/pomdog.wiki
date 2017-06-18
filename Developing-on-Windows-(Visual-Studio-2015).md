@@ -4,7 +4,7 @@
 
 * Git
 * Python 2.7+
-* Windows >= 8
+* Windows >= 10
 * Visual Studio 2015+
 
 ## Prerequisites
