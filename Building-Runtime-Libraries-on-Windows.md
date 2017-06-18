@@ -31,14 +31,14 @@ python tools/gyp.py build/pomdog.gyp -f msvs
 **PowerShell**
 
 ```powershell
-$env:Path += ";${env:ProgramFiles(x86)}\MSBuild\15.0\Bin"
+$env:Path += ";${env:ProgramFiles(x86)}\Microsoft Visual Studio\2017\BuildTools\MSBuild\15.0\Bin"
 MSBuild build.msvs\test\TestApp\TestApp.sln /t:Build /p:Configuration=Release
 ```
 
 **Git Bash (MinGW)**
 
 ```sh
-export PATH="$PATH:/c/Program Files (x86)/MSBuild/15.0/Bin"
+export PATH="$PATH:/c/Program Files (x86)/Microsoft Visual Studio/2017/BuildTools/MSBuild/15.0/Bin"
 MSBuild.exe build.msvs/build/pomdog.sln -t:Build -p:Configuration=Release
 ```
 
