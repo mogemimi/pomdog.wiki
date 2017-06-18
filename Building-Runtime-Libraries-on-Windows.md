@@ -1,7 +1,10 @@
 ## Build requirements
 
-* Windows 8 and Visual Studio 2015
+* Windows 8
 * Python 2.7+
+* Visual Studio 2017
+* [MSBuild 15.0](https://www.visualstudio.com/downloads/)
+  * Please see this link: [How can I install the VS2017 version of msbuild on a build server without installing the IDE?](https://stackoverflow.com/questions/42696948/how-can-i-install-the-vs2017-version-of-msbuild-on-a-build-server-without-instal)
 
 ## Get the sources
 
@@ -28,7 +31,7 @@ python tools/gyp.py build/pomdog.gyp -f msvs
 **PowerShell**
 
 ```powershell
-$env:Path += ";C:\Program Files (x86)\MSBuild\14.0\Bin"
+$env:Path += ";${env:ProgramFiles(x86)}\MSBuild\15.0\Bin"
 MSBuild build.msvs\test\TestApp\TestApp.sln /t:Build /p:Configuration=Release
 ```
 

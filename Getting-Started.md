@@ -92,20 +92,20 @@ xcodebuild -project Build.xcodefiles/QuickStart.xcodeproj -configuration Release
 open build/Release/QuickStart.app
 ```
 
-## Build with Visual Studio 2015 on Windows
+## Build with Visual Studio 2017 on Windows
 
 **1. Generate Visual Studio project files**
 
 PowerShell:
 ```powershell
 python Tools/gyp/gyp_main.py QuickStart.gyp --depth=. -f msvs `
-    -G msvs_version=2015 --generator-output=Build.msvs
+    -G msvs_version=2017 --generator-output=Build.msvs
 ```
 
 Git Bash (MinGW):
 ```sh
 python Tools/gyp/gyp_main.py QuickStart.gyp --depth=. -f msvs \
-    -G msvs_version=2015 --generator-output=Build.msvs
+    -G msvs_version=2017 --generator-output=Build.msvs
 ```
 
 **2. Setup Working Directory in Visual Studio**

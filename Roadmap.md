@@ -28,6 +28,7 @@
 * [x] DirectInput support
 * [x] Add HLSL custom shader support
 * [x] Add Visual Studio 2015 support
+* [x] Add Visual Studio 2017 support
 * [x] Add Vulkan API support (:fire: partial)
 * [x] Add Metal support (:fire: partial)
 * [ ] :fire: :fire: **Add DirectX 12 support (WIP)** :fire: :fire:

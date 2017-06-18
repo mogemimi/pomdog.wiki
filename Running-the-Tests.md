@@ -4,8 +4,8 @@
 
 * Git
 * Python 2.7
-* Xcode 7.3+ (Mac OS X)
-* Visual Studio 2015 (Windows)
+* Xcode 8.3+ (Mac OS X)
+* Visual Studio 2017 (Windows)
 * Clang 3.8 (Linux)
 
 #### Cloning unit testing framework
@@ -59,20 +59,20 @@ test/FrameworkTest/build/Release/unittest
 **PowerShell**
 ```powershell
 python tools\gyp\gyp_main.py test/FrameworkTest/unittest.gyp `
-  --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
+  --depth=. -f msvs -G msvs_version=2017 --generator-output=build.msvs
 ```
 
 **Git Bash (MinGW)**
 ```sh
 python tools/gyp/gyp_main.py test/FrameworkTest/unittest.gyp \
-  --depth=. -f msvs -G msvs_version=2015 --generator-output=build.msvs
+  --depth=. -f msvs -G msvs_version=2017 --generator-output=build.msvs
 ```
 
 #### 2. Build using MSBuild
 
 **PowerShell**
 ```powershell
-$msbuild = "${env:ProgramFiles(x86)}\MSBuild\14.0\Bin\MSBuild.exe"
+$msbuild = "${env:ProgramFiles(x86)}\MSBuild\15.0\Bin\MSBuild.exe"
 $solution = 'build.msvs\test\FrameworkTest\unittest.sln'
 $options = '/t:Build', '/p:Configuration=Release'
 & $msbuild $solution $options
@@ -80,7 +80,7 @@ $options = '/t:Build', '/p:Configuration=Release'
 
 **Git Bash (MinGW)**
 ```sh
-export MSBUILD="/c/Program Files (x86)/MSBuild/14.0/Bin/MSBuild.exe"
+export MSBUILD="/c/Program Files (x86)/MSBuild/15.0/Bin/MSBuild.exe"
 "$MSBUILD" build.msvs/test/FrameworkTest/unittest.sln -t:Build -p:Configuration=Release
 ```
 

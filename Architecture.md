@@ -20,11 +20,12 @@ Pomdog is available on the following platforms:
 * Direct3D 11 and 11.1
 * Direct3D 12 (preliminary)
 * OpenGL 4
+* Metal
 
 #### Build requirements
 
-* Xcode 7.3+ (Apple LLVM version 7.3)
-* Visual Studio 2015+
+* Xcode 8.3+ (Apple LLVM version 8.1.0)
+* Visual Studio 2017+
 * Python 2.7 (Python 3 is not supported yet, for running the [GYP](https://github.com/mogemimi/pomdog/wiki/How-to-Install-GYP))
 
 ## Dependencies
