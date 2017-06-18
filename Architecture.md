@@ -55,6 +55,7 @@ Pomdog is available on the following platforms:
 #### Mac OS X
 
 * Cocoa + OpenGL 3.3/4.1
+* Cocoa + Metal
 * Audio: OpenAL
 * (WIP) Gamepad: IOKit (IOHIDManager)
 * (WIP) Audio: CoreAudio/AudioUnit Toolkit

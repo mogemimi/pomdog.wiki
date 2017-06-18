@@ -38,7 +38,7 @@ MSBuild build.msvs\test\TestApp\TestApp.sln /t:Build /p:Configuration=Release
 **Git Bash (MinGW)**
 
 ```sh
-export PATH="$PATH:/c/Program Files (x86)/MSBuild/14.0/Bin"
+export PATH="$PATH:/c/Program Files (x86)/MSBuild/15.0/Bin"
 MSBuild.exe build.msvs/build/pomdog.sln -t:Build -p:Configuration=Release
 ```
 

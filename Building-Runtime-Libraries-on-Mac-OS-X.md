@@ -1,7 +1,8 @@
 ## Build requirements
 
-* Mac OS X 10.11 and Xcode 8.0
+* Mac OS X 10.11
 * Python 2.7+
+* Xcode 8.3+ (Apple LLVM version 8.1.0)
 
 ## Get the sources
 
