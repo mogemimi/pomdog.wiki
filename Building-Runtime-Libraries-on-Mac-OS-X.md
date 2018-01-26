@@ -2,7 +2,7 @@
 
 * Mac OS X 10.11
 * Python 2.7+
-* Xcode 8.3+ (Apple LLVM version 8.1.0)
+* Xcode 9.2+ (Apple LLVM version 9.0.0)
 
 ## Get the sources
 
