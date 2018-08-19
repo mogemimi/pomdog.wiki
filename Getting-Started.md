@@ -1,3 +1,5 @@
+> :warning: **This is the documentation for older version. Please see the new documentation [Getting Started](https://github.com/mogemimi/pomdog/blob/master/docs/Getting-Started.md) instead.**
+
 ## Clone the repo with Git
 
 ```sh

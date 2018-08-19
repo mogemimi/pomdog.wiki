@@ -1,3 +1,5 @@
+> :warning: **This is the documentation for older version. Please see the new documentation [Running the Tests](https://github.com/mogemimi/pomdog/blob/master/docs/Running-the-Tests.md) instead.**
+
 ## Prerequisites
 
 #### Build requirements

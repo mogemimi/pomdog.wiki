@@ -1,3 +1,5 @@
+> :warning: **This is the documentation for older version. Please see the new documentation [Versioning](https://github.com/mogemimi/pomdog/blob/master/docs/Versioning.md) instead.**
+
 # How does Pomdog versioning work?
 
 Pomdog follows [semver](http://semver.org/).

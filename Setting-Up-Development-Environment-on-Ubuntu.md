@@ -1,3 +1,5 @@
+> :warning: **This is the documentation for older version. Please see the new documentation [Setting Up Development Environment on Ubuntu](https://github.com/mogemimi/pomdog/blob/master/docs/Setting-Up-Development-Environment-on-Ubuntu.md) instead.**
+
 ## Requirements
 
 * Ubuntu 15.10 and later
