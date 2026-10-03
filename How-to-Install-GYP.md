@@ -15,7 +15,7 @@ For details, please see https://pypi.python.org/pypi/setuptools#unix-wget.
 
 ## Installing GYP
 
-First, install GYP from https://chromium.googlesource.com/external/.  
+First, install GYP from https://chromium.googlesource.com/external/gyp/.  
 From the root of your engine directory, run:
 
 ```shell
